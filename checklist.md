@@ -29,10 +29,10 @@
 
 ### 5. Patient–Doctor Mapping
 
-* [ ] Create Mapping model (patient_id, doctor_id)
-* [ ] Implement assign doctor → patient API
-* [ ] Implement list mappings API
-* [ ] Implement delete mapping API
+* [x] Create Mapping model (patient_id, doctor_id)
+* [x] Implement assign doctor → patient API
+* [x] Implement list mappings API
+* [x] Implement delete mapping API
 
 ### 6. Validation & Error Handling
 
