@@ -23,9 +23,9 @@
 
 ### 4. Doctor Management
 
-* [ ] Create Doctor model
-* [ ] Implement CRUD APIs for doctors
-* [ ] Allow authenticated users to manage doctors
+* [x] Create Doctor model
+* [x] Implement CRUD APIs for doctors
+* [x] Allow authenticated users to manage doctors
 
 ### 5. Patient–Doctor Mapping
 
