@@ -13,7 +13,7 @@
 * [x] Create User model (id, name, email, passwordHash)
 * [x] Implement `register` API (hash password with bcrypt)
 * [x] Implement `login` API (validate user & generate JWT)
-* [ ] Add JWT middleware for protecting routes
+* [x] Add JWT middleware for protecting routes
 
 ### 3. Patient Management
 
