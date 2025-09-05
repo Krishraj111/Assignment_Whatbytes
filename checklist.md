@@ -17,9 +17,9 @@
 
 ### 3. Patient Management
 
-* [ ] Create Patient model
-* [ ] Implement CRUD APIs for patients
-* [ ] Ensure only authenticated users can manage their patients
+* [x] Create Patient model
+* [x] Implement CRUD APIs for patients
+* [x] Ensure only authenticated users can manage their patients
 
 ### 4. Doctor Management
 
