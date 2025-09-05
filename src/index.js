@@ -1,11 +1,14 @@
 const express = require('express');
 require('dotenv').config();
 const sequelize = require('./config/database');
+const authRoutes = require('./routes/auth');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.use(express.json());
+
+app.use('/api/auth', authRoutes);
 
 app.get('/', (req, res) => {
   res.send('Healthcare API is running!');
