@@ -5,7 +5,7 @@
 * [x] Initialize Node.js project (`npm init -y`)
 * [x] Install dependencies (`express`, `pg`, `sequelize`, `jsonwebtoken`, `bcrypt`, `dotenv`, `express-validator`)
 * [ ] Setup PostgreSQL database
-* [ ] Configure ORM connection
+* [x] Configure ORM connection
 * [x] Create project structure (`src`, `.env`)
 
 ### 2. Authentication
