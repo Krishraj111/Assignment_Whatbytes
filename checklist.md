@@ -36,8 +36,8 @@
 
 ### 6. Validation & Error Handling
 
-* [ ] Add request validation (e.g., email format, required fields)
-* [ ] Add centralized error handler middleware
+* [x] Add request validation (e.g., email format, required fields)
+* [x] Add centralized error handler middleware
 
 ### 7. Final Touch
 
