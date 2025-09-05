@@ -43,4 +43,4 @@
 
 * [x] Use `.env` for DB credentials & JWT secret
 * [ ] Test APIs using Postman / Thunder Client
-* [ ] Write README with API docs
+* [x] Write README with API docs
