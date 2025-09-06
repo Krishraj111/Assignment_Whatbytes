@@ -1,9 +1,22 @@
 const Mapping = require('../models/mapping');
+const Patient = require('../models/patient');
+const Doctor = require('../models/doctor');
 
 // Assign a doctor to a patient
 exports.addMapping = async (req, res) => {
   try {
     const { patientId, doctorId } = req.body;
+
+    const patient = await Patient.findByPk(patientId);
+    if (!patient) {
+      return res.status(404).json({ message: 'Patient not found' });
+    }
+
+    const doctor = await Doctor.findByPk(doctorId);
+    if (!doctor) {
+      return res.status(404).json({ message: 'Doctor not found' });
+    }
+
     const mapping = await Mapping.create({ patientId, doctorId });
     res.status(201).json({ message: 'Mapping added successfully', mapping });
   } catch (error) {
